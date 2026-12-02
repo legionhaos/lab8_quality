@@ -1,0 +1,15 @@
+# Виртуальное окружение и кэши Python / инструментов
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Сборка и временные файлы
+build/
+dist/
+*.egg-info/
+.DS_Store
+~$*
